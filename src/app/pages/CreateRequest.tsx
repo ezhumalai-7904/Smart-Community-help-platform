@@ -55,7 +55,7 @@ export const CreateRequest: React.FC = () => {
         formDataToSend.append("image", image);
       }
 
-      const response = await fetch('http://localhost:8080/api/requests', {
+      const response = await fetch('https://smart-community-backend-b5ez.onrender.com/api/requests', {
         method: 'POST',
         body: formDataToSend,
       });

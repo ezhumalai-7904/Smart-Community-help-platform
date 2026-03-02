@@ -6,7 +6,7 @@ export default function RequestDetails() {
     const [request, setRequest] = useState<any>(null);
 
     useEffect(() => {
-        fetch(`http://localhost:8080/api/requests/${id}`)
+        fetch(`https://smart-community-backend-b5ez.onrender.com/api/requests/${id}`)
             .then(res => res.json())
             .then(data => setRequest(data));
     }, [id]);
@@ -20,7 +20,7 @@ export default function RequestDetails() {
 
                 {/* Image */}
                 <img
-                    src={`http://localhost:8080${request.imageUrl}`}
+                    src={`https://smart-community-backend-b5ez.onrender.com${request.imageUrl}`}
                     className="w-full h-72 object-cover"
                 />
 

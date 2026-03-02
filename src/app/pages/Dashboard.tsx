@@ -66,7 +66,7 @@ export const Dashboard: React.FC = () => {
   );
 
   useEffect(() => {
-    fetch('http://localhost:8080/api/requests')
+    fetch('https://smart-community-backend-b5ez.onrender.com/api/requests')
       .then(res => res.json())
       .then(data => {
         console.log("Backend Requests:", data);
@@ -101,7 +101,7 @@ export const Dashboard: React.FC = () => {
 
 
   const handleAcceptRequest = async (id: number) => {
-    await fetch(`http://localhost:8080/api/requests/${id}/accept`, {
+    await fetch(`https://smart-community-backend-b5ez.onrender.com/api/requests/${id}/accept`, {
       method: "PUT"
     });
 
@@ -115,7 +115,7 @@ export const Dashboard: React.FC = () => {
   };
 
   const handleCompleteRequest = async (id: number) => {
-    await fetch(`http://localhost:8080/api/requests/${id}/complete`, {
+    await fetch(`https://smart-community-backend-b5ez.onrender.com/api/requests/${id}/complete`, {
       method: "PUT"
     });
 
